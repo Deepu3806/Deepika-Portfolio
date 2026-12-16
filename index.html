@@ -1,10 +1,10 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Deepika Praveen — CSE Portfolio</title>
-    <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500&family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
@@ -43,7 +43,6 @@
             overflow-x: hidden;
         }
 
-        /* Navigation Hover Effects */
         nav {
             display: flex;
             justify-content: space-between;
@@ -122,7 +121,6 @@
             color: var(--accent-coral);
         }
 
-        /* Container Layout */
         .container {
             max-width: 1200px;
             margin: 0 auto;
@@ -159,7 +157,6 @@
             text-transform: uppercase;
         }
 
-        /* Hero Section */
         .hero {
             display: grid;
             grid-template-columns: 1.2fr 0.8fr;
@@ -247,79 +244,31 @@
             color: var(--accent-lime);
         }
 
-        /* Terminal Widget Hover Effects */
-        .terminal-card {
-            background-color: var(--card-bg);
-            border: 1px solid var(--card-border);
-            padding: 1.5rem;
-            font-family: var(--font-mono);
-            border-radius: 4px;
-            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
-            transition: var(--transition-smooth);
-        }
-
-        .terminal-card:hover {
-            border-color: rgba(195, 245, 60, 0.4);
-            transform: translateY(-5px);
-            box-shadow: 0 15px 35px -10px rgba(0, 0, 0, 0.8), 0 0 15px rgba(195, 245, 60, 0.1);
-        }
-
-        .terminal-header {
-            display: flex;
-            justify-content: space-between;
-            font-size: 0.75rem;
-            color: var(--text-muted);
-            margin-bottom: 1.5rem;
-            padding-bottom: 0.5rem;
-            border-bottom: 1px solid var(--card-border);
-        }
-
-        .status-online {
-            color: var(--accent-cyan);
+        /* Profile Photo */
+        .profile-photo-card {
             display: flex;
             align-items: center;
-            gap: 0.3rem;
-        }
-
-        .status-online::before {
-            content: "";
-            width: 6px;
-            height: 6px;
-            background-color: var(--accent-cyan);
-            border-radius: 50%;
-            box-shadow: 0 0 8px var(--accent-cyan);
-        }
-
-        .terminal-code {
-            color: var(--accent-lime);
-            font-size: 0.9rem;
-            line-height: 1.8;
-            margin-bottom: 2rem;
-        }
-
-        .terminal-code .key { color: var(--text-main); }
-
-        .terminal-btn {
-            background: transparent;
-            border: 1px solid var(--card-border);
-            color: var(--accent-lime);
-            padding: 0.7rem 1rem;
-            font-family: var(--font-mono);
-            font-size: 0.85rem;
-            cursor: pointer;
-            width: 100%;
-            text-align: left;
+            justify-content: center;
+            min-height: 420px;
             transition: var(--transition-smooth);
         }
 
-        .terminal-btn:hover {
-            background: var(--accent-lime);
-            color: #000;
-            border-color: var(--accent-lime);
-            font-weight: 500;
+        .profile-photo {
+            display: block;
+            width: 100%;
+            max-width: 430px;
+            height: auto;
+            object-fit: contain;
+            transition: var(--transition-smooth);
+            filter: drop-shadow(0 12px 28px rgba(0, 0, 0, 0.35));
         }
 
-        /* Skill Cards Hover Effects */
+        .profile-photo-card:hover .profile-photo {
+            transform: translateY(-5px) scale(1.02);
+            filter: drop-shadow(0 16px 32px rgba(195, 245, 60, 0.12));
+        }
+
+        /* Skill Cards */
         .skills-grid {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
@@ -396,7 +345,7 @@
             color: var(--accent-lime);
         }
 
-        /* Project Cards Hover Effects */
+        /* Project Cards */
         .project-card {
             background: var(--card-bg);
             border: 1px solid var(--card-border);
@@ -440,28 +389,6 @@
             max-width: 700px;
         }
 
-        .project-actions {
-            display: flex;
-            gap: 1rem;
-            align-items: center;
-        }
-
-        .tag-btn {
-            background: transparent;
-            border: 1px solid var(--card-border);
-            color: var(--accent-cyan);
-            font-family: var(--font-mono);
-            font-size: 0.75rem;
-            padding: 0.4rem 0.8rem;
-            text-transform: uppercase;
-            transition: var(--transition-smooth);
-        }
-
-        .tag-btn:hover {
-            border-color: var(--accent-cyan);
-            background: rgba(78, 204, 163, 0.08);
-            transform: translateY(-2px);
-        }
         .project-link-btn {
             display: inline-block;
             margin-top: 1rem;
@@ -480,7 +407,7 @@
             background: rgba(78, 204, 163, 0.08);
             transform: translateY(-2px);
             border-color: var(--accent-cyan);
-}
+        }
 
         .toggle-details-btn {
             background: none;
@@ -526,7 +453,7 @@
             text-transform: uppercase;
         }
 
-        /* Academic Record Hover Effects */
+        /* Academic Record */
         .academic-grid {
             display: grid;
             grid-template-columns: 2fr 1fr 1fr;
@@ -567,7 +494,7 @@
             transform-origin: left;
         }
 
-        /* Experience & Certifications Hover Effects */
+        /* Experience & Certifications */
         .experience-container {
             display: grid;
             grid-template-columns: 1fr 1fr;
@@ -642,7 +569,7 @@
             margin-bottom: 0;
         }
 
-        /* Contact Section Hover Effects */
+        /* Contact Section */
         .contact-grid {
             display: grid;
             grid-template-columns: 1fr 1fr;
@@ -706,16 +633,24 @@
             .hero, .experience-container, .contact-grid, .academic-grid {
                 grid-template-columns: 1fr;
             }
-            .hero-name { font-size: 3.5rem; }
-            .nav-links { display: none; }
+
+            .hero-name {
+                font-size: 3.5rem;
+            }
+
+            .nav-links {
+                display: none;
+            }
         }
     </style>
 </head>
+
 <body>
 
     <!-- Navigation -->
     <nav>
         <a href="#" class="logo">DP<span>.</span></a>
+
         <ul class="nav-links">
             <li><a href="#about">About</a></li>
             <li><a href="#skills">Skills</a></li>
@@ -727,36 +662,42 @@
     </nav>
 
     <div class="container">
+
         <!-- Hero Section -->
         <section id="about" class="hero">
             <div>
                 <div class="hero-tag">PORTFOLIO / 2025-26</div>
+
                 <h1 class="hero-name">Deepika <span>Praveen</span></h1>
-                <p class="hero-desc">Third-year BE Computer Science Engineering student exploring data analysis, artificial intelligence, and practical web projects.</p>
-                <div class="hero-meta">B.E. COMPUTER SCIENCE ENGINEERING · 3RD YEAR | CHENNAI, INDIA</div>
+
+                <p class="hero-desc">
+                    Motivated third-year B.E. Computer Science Engineering student interested in Data Science, Data Analytics, Artificial Intelligence, Machine Learning, and Cloud Computing. Passionate about problem-solving and applying technical knowledge to real-world projects.
+                </p>
+
+                <div class="hero-meta">
+                    B.E. COMPUTER SCIENCE ENGINEERING · 3RD YEAR | CHENNAI, INDIA
+                </div>
+
                 <a href="#projects" class="btn-primary">Explore the work ↗</a>
             </div>
 
-            <div class="terminal-card">
-                <div class="terminal-header">
-                    <span>PROFILE.LOG</span>
-                    <span class="status-online">ONLINE</span>
-                </div>
-                <div class="terminal-code">
-                    <p><span class="key">focus</span> = ["data", "AI", "web"]</p>
-                    <p><span class="key">status</span> = "building + learning"</p>
-                    <p><span class="key">base</span> = "Chennai, IN"</p>
-                </div>
-                <button class="terminal-btn">$ open portfolio ✨</button>
+            <div class="profile-photo-card">
+                <img
+                    class="profile-photo"
+                    src="Deepika-photoaidcom-cropped.webp"
+                    alt="Profile photo of Deepika Praveen">
             </div>
         </section>
 
         <!-- Technical Skills -->
         <section id="skills" style="margin-top: 6rem;">
             <div class="section-header">
-                <h2 class="section-title"><span class="section-num">01</span>Technical skills</h2>
+                <h2 class="section-title">
+                    <span class="section-num">01</span>Technical skills
+                </h2>
                 <span class="section-subtitle">A WORKING TOOLKIT</span>
             </div>
+
             <div class="skills-grid">
                 <div class="skill-card">
                     <div class="card-num">01</div>
@@ -764,16 +705,32 @@
                     <p class="skill-tags">Python · Java · C · SQL</p>
                     <span class="card-arrow">↗</span>
                 </div>
+
                 <div class="skill-card">
                     <div class="card-num">02</div>
-                    <h3 class="skill-title">Analytics</h3>
-                    <p class="skill-tags">Power BI · Tableau</p>
+                    <h3 class="skill-title">Data Analytics</h3>
+                    <p class="skill-tags">Pandas · NumPy · Matplotlib · Tableau · Power BI</p>
                     <span class="card-arrow">↗</span>
                 </div>
+
                 <div class="skill-card">
                     <div class="card-num">03</div>
+                    <h3 class="skill-title">AI / Machine Learning</h3>
+                    <p class="skill-tags">Machine Learning · Generative AI · Scikit-learn</p>
+                    <span class="card-arrow">↗</span>
+                </div>
+
+                <div class="skill-card">
+                    <div class="card-num">04</div>
+                    <h3 class="skill-title">Cloud</h3>
+                    <p class="skill-tags">Google Cloud Platform</p>
+                    <span class="card-arrow">↗</span>
+                </div>
+
+                <div class="skill-card">
+                    <div class="card-num">05</div>
                     <h3 class="skill-title">Tools</h3>
-                    <p class="skill-tags">Git & GitHub · VS Code</p>
+                    <p class="skill-tags">Google Colab · Git · GitHub · VS Code</p>
                     <span class="card-arrow">↗</span>
                 </div>
             </div>
@@ -782,7 +739,9 @@
         <!-- Selected Work -->
         <section id="projects" style="margin-top: 6rem;">
             <div class="section-header">
-                <h2 class="section-title"><span class="section-num">02</span>Selected work</h2>
+                <h2 class="section-title">
+                    <span class="section-num">02</span>Selected work
+                </h2>
                 <span class="section-subtitle">BUILT TO LEARN BY DOING</span>
             </div>
 
@@ -792,91 +751,194 @@
                     <span>PROJECT / 01</span>
                     <span>DATA ANALYTICS</span>
                 </div>
-                <h3 class="project-title">AI-Powered Job Market & Skill Demand Analyzer</h3>
-                <p class="project-desc">A data analytics project focused on understanding job-market signals and the skills employers are asking for.</p>
 
-                <button class="toggle-details-btn" onclick="toggleDetails('proj1', this)">View details ↗</button>
+                <h3 class="project-title">AI-Powered Job Market & Skill Demand Analyzer</h3>
+
+                <p class="project-desc">
+                    A data analytics project focused on understanding job-market signals and the skills employers are asking for.
+                </p>
+
+                <button class="toggle-details-btn" onclick="toggleDetails('proj1', this)">
+                    View details ↗
+                </button>
 
                 <div id="proj1" class="project-details">
                     <div class="notes-label">NOTES</div>
-                    <p class="project-desc">AI-Powered Job Market & Skill Demand Analyzer is a real-world data analytics project focused on analyzing hiring trends, salary patterns, and analyst job opportunities using Python, Pandas, and Power BI. This project includes data cleaning, exploratory data analysis (EDA), visualization, and interactive business intelligence dashboard development.</p>
+
+                    <p class="project-desc">
+                        AI-Powered Job Market & Skill Demand Analyzer is a real-world data analytics project focused on analyzing hiring trends, salary patterns, and analyst job opportunities using Python, Pandas, and Power BI. This project includes data cleaning, exploratory data analysis (EDA), visualization, and interactive business intelligence dashboard development.
+                    </p>
 
                     <a href="https://github.com/Deepu3806/AI-Job-Market-Analyzer"
-                        class="project-link-btn"
-                        target="_blank"
-                        rel="noopener noreferrer">
+                       class="project-link-btn"
+                       target="_blank"
+                       rel="noopener noreferrer">
                         PROJECT LINK
                     </a>
                 </div>
             </div>
+
             <!-- Project 2 -->
             <div class="project-card">
                 <div class="project-top">
                     <span>PROJECT / 02</span>
-                    <span>WEB DEVELOPMENT</span>
+                    <span>DATA SCIENCE</span>
                 </div>
-                <h3 class="project-title">Meals On Wheels</h3>
-                <p class="project-desc">An online food delivery website that demonstrates a practical web-development workflow.</p>
 
-                <button class="toggle-details-btn" onclick="toggleDetails('proj2', this)">View details ↗</button>
+                <h3 class="project-title">Precision Farming — Crop Yield Prediction REST API</h3>
+
+                <p class="project-desc">
+                    A machine learning solution that predicts crop yield using soil, weather, and agricultural parameters.
+                </p>
+
+                <button class="toggle-details-btn" onclick="toggleDetails('proj2', this)">
+                    View details ↗
+                </button>
 
                 <div id="proj2" class="project-details">
                     <div class="notes-label">NOTES</div>
-                    <p class="project-desc">Meals on Wheels is a front-end food delivery web project built by three developers using HTML, CSS, and JavaScript. It simulates a real online ordering platform with interactive menus and a shopping cart.</p>
 
-                    <a href="https://github.com/harshinijain/online-food-delivery-repo"
-                        class="project-link-btn"
-                        target="_blank"
-                        rel="noopener noreferrer">
+                    <p class="project-desc">
+                        Developed a crop-yield prediction system using Random Forest Regression. Built a Flask REST API to deliver yield predictions, calculate the Yield Performance Index (YPI), and assess crop production risk levels.
+                    </p>
+
+                    <a href="https://colab.research.google.com/drive/14EwPRXht3uqFmTkReG0l4KHrGTby7pLL?usp=sharing"
+                       class="project-link-btn"
+                       target="_blank"
+                       rel="noopener noreferrer">
                         PROJECT LINK
                     </a>
                 </div>
             </div>
+
             <!-- Project 3 -->
-<div class="project-card">
-    <div class="project-top">
-        <span>PROJECT / 03</span>
-        <span>WEB DEVELOPMENT</span>
-    </div>
-    <h3 class="project-title">Fitness and Diet Planner</h3>
-    <p class="project-desc">A website concept for planning fitness routines and diet choices in one place.</p>
+            <div class="project-card">
+                <div class="project-top">
+                    <span>PROJECT / 03</span>
+                    <span>DATA SCIENCE</span>
+                </div>
 
-    <button class="toggle-details-btn" onclick="toggleDetails('proj3', this)">View details ↗</button>
+                <h3 class="project-title">Spotify Global Music Dataset Visualization & Popularity Prediction</h3>
 
-    <div id="proj3" class="project-details">
-        <div class="notes-label">NOTES</div>
-        <p class="project-desc">The Fitness Diet Planner is a static web tool that helps you set up a profile, calculate daily calories, plan weekly meals and workouts, track progress, and export data as a CSV file. It runs locally in your browser with no backend needed.</p>
+                <p class="project-desc">
+                    An analysis of global music trends and track popularity patterns using the Spotify dataset (2009–2025).
+                </p>
 
-        <a href="https://github.com/Deepu3806/Fitness_and_Diet_Planner"
-           class="project-link-btn"
-           target="_blank"
-           rel="noopener noreferrer">
-            PROJECT LINK
-        </a>
-    </div>
-</div>
+                <button class="toggle-details-btn" onclick="toggleDetails('proj3', this)">
+                    View details ↗
+                </button>
+
+                <div id="proj3" class="project-details">
+                    <div class="notes-label">NOTES</div>
+
+                    <p class="project-desc">
+                        Performed data preprocessing, exploratory data analysis, and feature engineering using Python. Created visualizations with Matplotlib and Seaborn, and developed a Scikit-learn Linear Regression model to predict track popularity.
+                    </p>
+
+                    <a href="https://colab.research.google.com/drive/1QPXkDAASkZcBu3mp1OQZUQ4QGc9_hnyt?usp=sharing"
+                       class="project-link-btn"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        PROJECT LINK
+                    </a>
+                </div>
+            </div>
+
+            <!-- Project 4 -->
+            <div class="project-card">
+                <div class="project-top">
+                    <span>PROJECT / 04</span>
+                    <span>WEB DEVELOPMENT</span>
+                </div>
+
+                <h3 class="project-title">Meals On Wheels</h3>
+
+                <p class="project-desc">
+                    An online food delivery website that demonstrates a practical web-development workflow.
+                </p>
+
+                <button class="toggle-details-btn" onclick="toggleDetails('proj4', this)">
+                    View details ↗
+                </button>
+
+                <div id="proj4" class="project-details">
+                    <div class="notes-label">NOTES</div>
+
+                    <p class="project-desc">
+                        Meals on Wheels is a front-end food delivery web project built by three developers using HTML, CSS, and JavaScript. It simulates a real online ordering platform with interactive menus and a shopping cart.
+                    </p>
+
+                    <a href="https://github.com/harshinijain/online-food-delivery-repo"
+                       class="project-link-btn"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        PROJECT LINK
+                    </a>
+                </div>
+            </div>
+
+            <!-- Project 5 -->
+            <div class="project-card">
+                <div class="project-top">
+                    <span>PROJECT / 05</span>
+                    <span>WEB DEVELOPMENT</span>
+                </div>
+
+                <h3 class="project-title">Fitness and Diet Planner</h3>
+
+                <p class="project-desc">
+                    A website concept for planning fitness routines and diet choices in one place.
+                </p>
+
+                <button class="toggle-details-btn" onclick="toggleDetails('proj5', this)">
+                    View details ↗
+                </button>
+
+                <div id="proj5" class="project-details">
+                    <div class="notes-label">NOTES</div>
+
+                    <p class="project-desc">
+                        The Fitness Diet Planner is a static web tool that helps you set up a profile, calculate daily calories, plan weekly meals and workouts, track progress, and export data as a CSV file. It runs locally in your browser with no backend needed.
+                    </p>
+
+                    <a href="https://github.com/Deepu3806/Fitness_and_Diet_Planner"
+                       class="project-link-btn"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        PROJECT LINK
+                    </a>
+                </div>
+            </div>
         </section>
 
         <!-- Academic Record -->
         <section id="education" style="margin-top: 6rem;">
             <div class="section-header">
-                <h2 class="section-title"><span class="section-num">03</span>Academic record</h2>
+                <h2 class="section-title">
+                    <span class="section-num">03</span>Academic record
+                </h2>
                 <span class="section-subtitle">A STRONG FOUNDATION</span>
             </div>
+
             <div class="academic-grid">
                 <div class="academic-col">
                     <div class="notes-label">CURRENTLY STUDYING</div>
-                    <h3 style="font-family: var(--font-serif); font-size: 1.8rem; margin: 0.5rem 0;">B.E. in Computer Science Engineering</h3>
+                    <h3 style="font-family: var(--font-serif); font-size: 1.8rem; margin: 0.5rem 0;">
+                        B.E. in Computer Science Engineering
+                    </h3>
                     <p style="color: var(--text-muted);">S.A. Engineering College, Avadi</p>
                 </div>
+
                 <div class="academic-col" style="background: rgba(195, 245, 60, 0.03);">
                     <div class="notes-label" style="color: var(--text-muted);">CGPA</div>
-                    <div class="cgpa-val">8.6</div>
+                    <div class="cgpa-val">8.62</div>
                     <div style="color: var(--text-muted); font-family: var(--font-mono); font-size: 0.8rem;">/ 10.0</div>
                 </div>
+
                 <div class="academic-col">
                     <div class="notes-label" style="color: var(--text-muted);">YEAR</div>
                     <div style="font-weight: 600; margin-bottom: 1rem;">3rd Year</div>
+
                     <div class="notes-label" style="color: var(--text-muted);">GRADUATION</div>
                     <div style="font-weight: 600;">2028</div>
                 </div>
@@ -886,29 +948,34 @@
         <!-- Experience & Learning -->
         <section id="experience" style="margin-top: 6rem;">
             <div class="section-header">
-                <h2 class="section-title"><span class="section-num">03</span>Experience & learning</h2>
+                <h2 class="section-title">
+                    <span class="section-num">03</span>Experience & learning
+                </h2>
                 <span class="section-subtitle">PRACTICAL EXPOSURE</span>
             </div>
+
             <div class="experience-container">
                 <div>
                     <div class="exp-item">
                         <div>
                             <div class="exp-role">Generative AI and Cloud Computing Intern</div>
-                            <div class="exp-company">NASSCOM</div>
+                            <div class="exp-company">NASSCOM · 14 Jul 2025 – 01 Sep 2025</div>
                         </div>
                         <span class="exp-arrow">↗</span>
                     </div>
+
                     <div class="exp-item">
                         <div>
                             <div class="exp-role">Data Science Intern</div>
-                            <div class="exp-company">SkillCraft Technology</div>
+                            <div class="exp-company">SkillCraft Technology · 01 Sep 2025 – 30 Sep 2025</div>
                         </div>
                         <span class="exp-arrow">↗</span>
                     </div>
+
                     <div class="exp-item">
                         <div>
                             <div class="exp-role">Data Analyst Intern</div>
-                            <div class="exp-company">Oasis Infobytes</div>
+                            <div class="exp-company">Oasis Infobytes · 05 Dec 2025 – 15 Jan 2026</div>
                         </div>
                         <span class="exp-arrow">↗</span>
                     </div>
@@ -916,17 +983,30 @@
 
                 <div class="cert-card">
                     <div class="notes-label" style="margin-bottom: 1.5rem;">CERTIFICATIONS</div>
+
                     <div class="cert-item">
                         <div style="font-weight: 600;">Python Essentials 1</div>
                         <div style="color: var(--text-muted); font-size: 0.85rem;">Cisco Networking Academy</div>
                     </div>
+
                     <div class="cert-item">
-                        <div style="font-weight: 600;">Python for Data Science</div>
+                        <div style="font-weight: 600;">Python for Data Science — Elite</div>
                         <div style="color: var(--text-muted); font-size: 0.85rem;">NPTEL</div>
                     </div>
+
+                    <div class="cert-item">
+                        <div style="font-weight: 600;">Artificial Intelligence: Concepts and Techniques — Silver + Elite</div>
+                        <div style="color: var(--text-muted); font-size: 0.85rem;">NPTEL · IISc Bangalore</div>
+                    </div>
+
                     <div class="cert-item">
                         <div style="font-weight: 600;">AI Fluency: Framework & Foundations</div>
                         <div style="color: var(--text-muted); font-size: 0.85rem;">Anthropic</div>
+                    </div>
+
+                    <div class="cert-item">
+                        <div style="font-weight: 600;">MePro Pearson — Level 10</div>
+                        <div style="color: var(--text-muted); font-size: 0.85rem;">English Communication Certification</div>
                     </div>
                 </div>
             </div>
@@ -937,24 +1017,31 @@
             <div class="section-header">
                 <span class="section-subtitle">CONTACT / 04</span>
             </div>
+
             <div class="contact-grid">
                 <div>
                     <h2 class="contact-title">Let's build <span>something useful.</span></h2>
-                    <p style="color: var(--text-muted); max-width: 400px;">Open to conversations about data, AI, web projects, and early-career opportunities.</p>
+                    <p style="color: var(--text-muted); max-width: 400px;">
+                        Open to conversations about data, AI, web projects, and early-career opportunities.
+                    </p>
                 </div>
+
                 <div class="contact-links">
                     <a href="mailto:pvdeepika3806@gmail.com" class="contact-link-item">
                         <span>✉ Email</span>
                         <span>pvdeepika3806@gmail.com ↗</span>
                     </a>
+
                     <a href="https://www.linkedin.com/in/deepika-praveen-421263329/" class="contact-link-item">
                         <span>in LinkedIn</span>
                         <span>Deepika Praveen ↗</span>
                     </a>
+
                     <a href="https://github.com/Deepu3806" class="contact-link-item">
                         <span>💻 GitHub</span>
                         <span>Deepu3806 ↗</span>
                     </a>
+
                     <a href="tel:+918925757240" class="contact-link-item">
                         <span>📞 Phone</span>
                         <span>+91 89257 57240 ↗</span>
@@ -974,6 +1061,7 @@
     <script>
         function toggleDetails(id, btn) {
             const el = document.getElementById(id);
+
             if (el.classList.contains('active')) {
                 el.classList.remove('active');
                 btn.innerHTML = 'View details ↗';
@@ -984,4 +1072,4 @@
         }
     </script>
 </body>
-</html>s
+</html>
